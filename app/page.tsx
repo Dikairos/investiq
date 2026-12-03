@@ -36,18 +36,11 @@ export default function Home() {
       <section className="grid gap-6 xl:grid-cols-[minmax(0,1.45fr)_minmax(17rem,0.65fr)]">
         <div className="surface-card flex min-h-[300px] flex-col justify-between p-6 sm:p-8">
           <div>
-            <div className="flex flex-wrap items-center gap-3">
-              <p className="page-kicker">Investment research, made clear</p>
-              <span className="border border-[#E9E5EF] px-2 py-1 text-[10px] font-medium uppercase tracking-wide text-[#777281]">
-                Nigeria edition
-              </span>
-            </div>
             <h1 className="mt-5 max-w-2xl text-[clamp(2rem,4vw,3rem)] font-semibold leading-[1.13] tracking-[-0.055em] text-[#201D29]">
-              Undestand Before You Invest.
+              Learn How ToInvest.
             </h1>
             <p className="mt-4 max-w-xl text-sm leading-7 text-[#777281] sm:text-[15px]">
-              Explore company profiles, compare key indicators, and make
-              financial reports easier to read—all in one focused workspace.
+              Learn. Grow. Master the art of investing."
             </p>
           </div>
           <div className="mt-7 flex flex-wrap gap-3">
