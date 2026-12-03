@@ -43,7 +43,7 @@ export default function Home() {
               </span>
             </div>
             <h1 className="mt-5 max-w-2xl text-[clamp(2rem,4vw,3rem)] font-semibold leading-[1.13] tracking-[-0.055em] text-[#201D29]">
-              Understand the business behind the numbers.
+              Undestand Before You Invest.
             </h1>
             <p className="mt-4 max-w-xl text-sm leading-7 text-[#777281] sm:text-[15px]">
               Explore company profiles, compare key indicators, and make
